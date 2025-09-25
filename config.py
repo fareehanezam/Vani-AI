@@ -1,2 +1,2 @@
 # Paste your Google AI API key here
-API_KEY = "AIzaSyBSjvIGwzyFVXUybEyNeNBiLRjyRvYZXmo"
+API_KEY = {google_api_key}
