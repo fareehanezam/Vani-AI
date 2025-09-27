@@ -1,0 +1,6 @@
+streamlit
+pyngrok
+google-generativeai
+python-dotenv
+Pillow
+pymongo
